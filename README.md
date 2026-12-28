@@ -37,8 +37,8 @@ Os testes chamam a API real, então é preciso estar conectado à internet.
 ## Estrutura
 
 ```
-src/serverest.js        → funções que chamam a API (GET e POST /usuarios)
-test/usuarios.test.js   → testes do recurso /usuarios
+src/serverest.js        → funções que chamam a API (GET /usuarios, POST /usuarios e POST /login)
+test/usuarios.test.js   → testes de usuários e login
 ```
 
 ## Próximos passos
@@ -47,6 +47,10 @@ test/usuarios.test.js   → testes do recurso /usuarios
 - [X] Testes de cadastro: sucesso e e-mail repetido
 - [X] Testes de login: sucesso e senha inválida
 - [X] Testes rodando no GitHub Actions a cada commit
+
+## Projeto relacionado
+
+Os mesmos fluxos da ServeRest também são testados pela interface no projeto [serverest-e2e-cypress](https://github.com/ThalitaAlves783/serverest-e2e-cypress), com Cypress: os dados são criados pela API e o comportamento é verificado na tela.
 
 ## Contato
 
